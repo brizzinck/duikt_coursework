@@ -4,7 +4,7 @@ import { useEffect } from 'react'
 import { useMeQuery } from '@/api/api'
 import { NextPageWithLayout } from '@/pages/_app'
 
-export function withAuth<P>(Component: NextPageWithLayout<P>) {
+export function withAuth<P extends object>(Component: NextPageWithLayout<P>) {
     return function Wrapped(props: P) {
         const { data, isError, isLoading } = useMeQuery()
         const router = useRouter()

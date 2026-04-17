@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+    --color-white: #F6F9EA;
+    --color-title: #A9B1D6;
+    --color-text: #848BAC;
+    --color-text-light: #F6F9EA;
+    --color-secondary: #202330;
+    --color-primary: #4E5579;
+    --color-yellow: #C0A578;
+    --color-green: #85C078;
+    --color-red: #C07878;
+    --color-blue: #78BDC0;
+    --color-violet: #A878C0;
+    --shadow-card: inset 2px 2px 5px rgb(105 100 100 / 25%), inset -2px -2px 4px rgb(0 0 0 / 25%), 0px 0px 6px rgb(24 19 19);
+    --shadow-item: inset 1px 1px 2px rgb(255 255 255 / 16%), inset -1px -1px 2px rgb(0 0 0 / 42%), 0px 0px 4px rgb(0 0 0 / 25%);
+}
+
+body {
+    font-family: Nunito, sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-image: url('/phone-background.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
